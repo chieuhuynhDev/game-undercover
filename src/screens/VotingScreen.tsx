@@ -57,7 +57,7 @@ export function VotingScreen({ onConfirmElimination, players }: VotingScreenProp
             <p className="m-0 mt-1 text-xl font-extrabold text-white">{selectedPlayer.name}</p>
             <div className="mt-4 flex justify-center gap-3">
               <Button
-                className="border-white/25 text-white hover:bg-white/10"
+                className="border-white bg-white font-semibold text-slate-900 shadow-sm hover:bg-slate-100 hover:text-slate-950"
                 onClick={() => setSelectedPlayerId(null)}
                 type="button"
                 variant="outline"
