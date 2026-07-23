@@ -1,0 +1,42 @@
+[
+  {
+    "id": "wp_000001",
+    "civilianWord": "Đàn guitar",
+    "undercoverWord": "Đàn violin"
+  },
+  {
+    "id": "wp_000002",
+    "civilianWord": "Mèo",
+    "undercoverWord": "Hổ"
+  },
+  {
+    "id": "wp_000003",
+    "civilianWord": "Cà phê",
+    "undercoverWord": "Trà"
+  },
+  {
+    "id": "wp_000004",
+    "civilianWord": "Xe đạp",
+    "undercoverWord": "Xe máy"
+  },
+  {
+    "id": "wp_000005",
+    "civilianWord": "Biển",
+    "undercoverWord": "Hồ"
+  },
+  {
+    "id": "wp_000006",
+    "civilianWord": "Bóng đá",
+    "undercoverWord": "Bóng rổ"
+  },
+  {
+    "id": "wp_000007",
+    "civilianWord": "Bánh mì",
+    "undercoverWord": "Hamburger"
+  },
+  {
+    "id": "wp_000008",
+    "civilianWord": "Mưa",
+    "undercoverWord": "Tuyết"
+  }
+]
