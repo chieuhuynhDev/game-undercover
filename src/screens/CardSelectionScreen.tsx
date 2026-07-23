@@ -17,8 +17,8 @@ export function CardSelectionScreen({ cards, currentPlayer, onClaimCard }: CardS
   const remainingCards = cards.filter((card) => card.state === 'face_down').length
 
   return (
-    <main className="relative isolate h-svh min-h-svh overflow-hidden text-white">
-      <div className="mx-auto flex h-full w-[calc(100%-32px)] max-w-[1040px] flex-col overflow-y-auto py-7 max-[700px]:w-[calc(100%-24px)] max-[700px]:py-5">
+    <main className="relative isolate h-svh min-h-svh overflow-y-auto overscroll-contain text-white">
+      <div className="mx-auto flex min-h-full w-[calc(100%-32px)] max-w-[860px] flex-col py-7 max-[700px]:w-[calc(100%-24px)] max-[700px]:py-5">
         <header className="shrink-0 text-center">
           <p className="m-0 text-sm font-bold uppercase tracking-[0.12em] text-cyan-300">Đến lượt</p>
           <h1 className="m-0 mt-2 text-4xl font-black tracking-tight text-white max-[700px]:text-3xl">
@@ -32,13 +32,13 @@ export function CardSelectionScreen({ cards, currentPlayer, onClaimCard }: CardS
           <strong className="text-xl text-white">{remainingCards}</strong>
         </div>
 
-        <section className="grid flex-1 grid-cols-2 content-start gap-5 py-8 sm:grid-cols-3 lg:grid-cols-4">
+        <section className="grid grid-cols-2 content-start gap-3 py-5 sm:grid-cols-3 lg:grid-cols-4">
           {cards.map((card, index) => {
             const isLocked = card.state === 'claimed_locked'
 
             return (
               <Button
-                className={`group relative h-44 w-full rounded-2xl border-2 p-0 shadow-xl transition-transform sm:h-52 ${isLocked ? 'cursor-not-allowed border-white/10 bg-slate-900/75 opacity-70' : 'border-amber-300/70 bg-gradient-to-br from-amber-300 to-orange-500 hover:-translate-y-1 hover:shadow-amber-300/30'}`}
+                className={`group relative h-32 w-full rounded-xl border-2 p-0 shadow-xl transition-transform sm:h-36 ${isLocked ? 'cursor-not-allowed border-white/10 bg-slate-900/75 opacity-70' : 'border-amber-300/70 bg-gradient-to-br from-amber-300 to-orange-500 hover:-translate-y-1 hover:shadow-amber-300/30'}`}
                 disabled={isLocked}
                 key={card.id}
                 onClick={() => setSelectedCard(card)}

@@ -11,10 +11,10 @@ export function checkWinner(players: readonly Player[]): WinnerResult {
   const undercoversAlive = alivePlayers.filter((player) => player.role === 'undercover').length
   const mrWhitesAlive = alivePlayers.filter((player) => player.role === 'mr_white').length
 
-  if (undercoversAlive > 0 && undercoversAlive >= civiliansAlive) {
+  if (undercoversAlive > 0 && civiliansAlive <= 1) {
     return {
       winner: 'undercover',
-      reason: 'Số Gián điệp còn lại đã bằng hoặc vượt số Dân làng.',
+      reason: 'Số Dân còn lại không đủ để tiếp tục loại Gián điệp.',
     }
   }
 

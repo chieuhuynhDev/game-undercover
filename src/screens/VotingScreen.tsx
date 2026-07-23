@@ -17,18 +17,18 @@ export function VotingScreen({ onConfirmElimination, players }: VotingScreenProp
 
   return (
     <main className="relative isolate h-svh min-h-svh overflow-hidden text-white">
-      <div className="mx-auto flex h-full w-[calc(100%-32px)] max-w-[760px] flex-col overflow-y-auto py-8 max-[700px]:w-[calc(100%-24px)] max-[700px]:py-5">
+      <div className="mx-auto flex h-full w-[calc(100%-32px)] max-w-[760px] flex-col overflow-hidden py-8 max-[700px]:w-[calc(100%-24px)] max-[700px]:py-5">
         <header className="text-center">
           <p className="m-0 text-sm font-bold uppercase tracking-[0.12em] text-orange-300">Giai đoạn bình chọn</p>
           <h1 className="m-0 mt-2 text-4xl font-black text-white max-[700px]:text-3xl">Ai bị loại?</h1>
           <p className="m-0 mt-3 text-white/75">Chọn một người chơi để công bố vai trò.</p>
         </header>
 
-        <Card className="mt-8 border-white/20 bg-white/10 text-white backdrop-blur-md">
-          <CardHeader>
+        <Card className="mt-8 flex min-h-0 flex-1 flex-col border-white/20 bg-white/10 text-white backdrop-blur-md">
+          <CardHeader className="shrink-0">
             <CardTitle className="text-white">Người chơi còn sống</CardTitle>
           </CardHeader>
-          <CardContent className="grid gap-3 sm:grid-cols-2">
+          <CardContent className="min-h-0 flex-1 space-y-3 overflow-y-auto pb-28 [scrollbar-color:rgb(255_255_255_/_55%)_transparent] [scrollbar-width:thin] sm:grid sm:grid-cols-2 sm:space-y-0 sm:gap-3">
             {alivePlayers.map((player) => {
               const isSelected = player.id === selectedPlayerId
 
@@ -52,7 +52,7 @@ export function VotingScreen({ onConfirmElimination, players }: VotingScreenProp
         </Card>
 
         {selectedPlayer && (
-          <div className="mt-5 rounded-2xl border border-orange-200/30 bg-orange-300/10 p-4 text-center">
+          <div className="fixed inset-x-4 bottom-4 z-20 mx-auto max-w-[760px] rounded-2xl border border-orange-200/45 bg-slate-950/90 p-4 text-center shadow-[0_16px_40px_rgb(0_0_0_/_35%)] backdrop-blur-xl">
             <p className="m-0 text-white/75">Loại người chơi này?</p>
             <p className="m-0 mt-1 text-xl font-extrabold text-white">{selectedPlayer.name}</p>
             <div className="mt-4 flex justify-center gap-3">

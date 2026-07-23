@@ -38,5 +38,465 @@
     "id": "wp_000008",
     "civilianWord": "Mưa",
     "undercoverWord": "Tuyết"
+  },
+  {
+    "id": "wp_000009",
+    "civilianWord": "Táo",
+    "undercoverWord": "Cam"
+  },
+  {
+    "id": "wp_000010",
+    "civilianWord": "Chuối",
+    "undercoverWord": "Xoài"
+  },
+  {
+    "id": "wp_000011",
+    "civilianWord": "Dưa hấu",
+    "undercoverWord": "Dưa lưới"
+  },
+  {
+    "id": "wp_000012",
+    "civilianWord": "Phở",
+    "undercoverWord": "Bún bò"
+  },
+  {
+    "id": "wp_000013",
+    "civilianWord": "Cơm tấm",
+    "undercoverWord": "Cơm gà"
+  },
+  {
+    "id": "wp_000014",
+    "civilianWord": "Pizza",
+    "undercoverWord": "Sandwich"
+  },
+  {
+    "id": "wp_000015",
+    "civilianWord": "Nước cam",
+    "undercoverWord": "Nước chanh"
+  },
+  {
+    "id": "wp_000016",
+    "civilianWord": "Socola",
+    "undercoverWord": "Kẹo"
+  },
+  {
+    "id": "wp_000017",
+    "civilianWord": "Kem",
+    "undercoverWord": "Sữa chua"
+  },
+  {
+    "id": "wp_000018",
+    "civilianWord": "Áo sơ mi",
+    "undercoverWord": "Áo thun"
+  },
+  {
+    "id": "wp_000019",
+    "civilianWord": "Quần jean",
+    "undercoverWord": "Quần short"
+  },
+  {
+    "id": "wp_000020",
+    "civilianWord": "Giày thể thao",
+    "undercoverWord": "Giày cao gót"
+  },
+  {
+    "id": "wp_000021",
+    "civilianWord": "Mũ bảo hiểm",
+    "undercoverWord": "Mũ len"
+  },
+  {
+    "id": "wp_000022",
+    "civilianWord": "Ba lô",
+    "undercoverWord": "Túi xách"
+  },
+  {
+    "id": "wp_000023",
+    "civilianWord": "Điện thoại",
+    "undercoverWord": "Máy tính bảng"
+  },
+  {
+    "id": "wp_000024",
+    "civilianWord": "Laptop",
+    "undercoverWord": "Máy tính bàn"
+  },
+  {
+    "id": "wp_000025",
+    "civilianWord": "Tivi",
+    "undercoverWord": "Máy chiếu"
+  },
+  {
+    "id": "wp_000026",
+    "civilianWord": "Tai nghe",
+    "undercoverWord": "Loa"
+  },
+  {
+    "id": "wp_000027",
+    "civilianWord": "Đồng hồ",
+    "undercoverWord": "Báo thức"
+  },
+  {
+    "id": "wp_000028",
+    "civilianWord": "Camera",
+    "undercoverWord": "Kính mắt"
+  },
+  {
+    "id": "wp_000029",
+    "civilianWord": "Sách",
+    "undercoverWord": "Truyện tranh"
+  },
+  {
+    "id": "wp_000030",
+    "civilianWord": "Bút chì",
+    "undercoverWord": "Bút bi"
+  },
+  {
+    "id": "wp_000031",
+    "civilianWord": "Bàn",
+    "undercoverWord": "Ghế"
+  },
+  {
+    "id": "wp_000032",
+    "civilianWord": "Giường",
+    "undercoverWord": "Sofa"
+  },
+  {
+    "id": "wp_000033",
+    "civilianWord": "Nhà",
+    "undercoverWord": "Căn hộ"
+  },
+  {
+    "id": "wp_000034",
+    "civilianWord": "Cửa sổ",
+    "undercoverWord": "Ban công"
+  },
+  {
+    "id": "wp_000035",
+    "civilianWord": "Thang máy",
+    "undercoverWord": "Cầu thang"
+  },
+  {
+    "id": "wp_000036",
+    "civilianWord": "Công viên",
+    "undercoverWord": "Sân vận động"
+  },
+  {
+    "id": "wp_000037",
+    "civilianWord": "Trường học",
+    "undercoverWord": "Thư viện"
+  },
+  {
+    "id": "wp_000038",
+    "civilianWord": "Bệnh viện",
+    "undercoverWord": "Nhà thuốc"
+  },
+  {
+    "id": "wp_000039",
+    "civilianWord": "Siêu thị",
+    "undercoverWord": "Chợ"
+  },
+  {
+    "id": "wp_000040",
+    "civilianWord": "Nhà hàng",
+    "undercoverWord": "Quán ăn"
+  },
+  {
+    "id": "wp_000041",
+    "civilianWord": "Sân bay",
+    "undercoverWord": "Ga tàu"
+  },
+  {
+    "id": "wp_000042",
+    "civilianWord": "Ô tô",
+    "undercoverWord": "Taxi"
+  },
+  {
+    "id": "wp_000043",
+    "civilianWord": "Xe buýt",
+    "undercoverWord": "Tàu điện"
+  },
+  {
+    "id": "wp_000044",
+    "civilianWord": "Thuyền",
+    "undercoverWord": "Cano"
+  },
+  {
+    "id": "wp_000045",
+    "civilianWord": "Máy bay",
+    "undercoverWord": "Trực thăng"
+  },
+  {
+    "id": "wp_000046",
+    "civilianWord": "Mặt trời",
+    "undercoverWord": "Mặt trăng"
+  },
+  {
+    "id": "wp_000047",
+    "civilianWord": "Sao băng",
+    "undercoverWord": "Cầu vồng"
+  },
+  {
+    "id": "wp_000048",
+    "civilianWord": "Núi",
+    "undercoverWord": "Đồi"
+  },
+  {
+    "id": "wp_000049",
+    "civilianWord": "Sông",
+    "undercoverWord": "Suối"
+  },
+  {
+    "id": "wp_000050",
+    "civilianWord": "Rừng",
+    "undercoverWord": "Vườn cây"
+  },
+  {
+    "id": "wp_000051",
+    "civilianWord": "Bánh cuốn",
+    "undercoverWord": "Bánh ướt"
+  },
+  {
+    "id": "wp_000052",
+    "civilianWord": "Bánh xèo",
+    "undercoverWord": "Bánh khọt"
+  },
+  {
+    "id": "wp_000053",
+    "civilianWord": "Bún chả",
+    "undercoverWord": "Bún thịt nướng"
+  },
+  {
+    "id": "wp_000054",
+    "civilianWord": "Cháo",
+    "undercoverWord": "Súp"
+  },
+  {
+    "id": "wp_000055",
+    "civilianWord": "Lẩu",
+    "undercoverWord": "Đồ nướng"
+  },
+  {
+    "id": "wp_000056",
+    "civilianWord": "Nem rán",
+    "undercoverWord": "Chả giò"
+  },
+  {
+    "id": "wp_000057",
+    "civilianWord": "Xôi",
+    "undercoverWord": "Cơm nếp"
+  },
+  {
+    "id": "wp_000058",
+    "civilianWord": "Mì Quảng",
+    "undercoverWord": "Cao lầu"
+  },
+  {
+    "id": "wp_000059",
+    "civilianWord": "Gỏi cuốn",
+    "undercoverWord": "Bò bía"
+  },
+  {
+    "id": "wp_000060",
+    "civilianWord": "Mực",
+    "undercoverWord": "Bạch tuộc"
+  },
+  {
+    "id": "wp_000061",
+    "civilianWord": "Tôm",
+    "undercoverWord": "Cua"
+  },
+  {
+    "id": "wp_000062",
+    "civilianWord": "Cá hồi",
+    "undercoverWord": "Cá ngừ"
+  },
+  {
+    "id": "wp_000063",
+    "civilianWord": "Thịt bò",
+    "undercoverWord": "Thịt heo"
+  },
+  {
+    "id": "wp_000064",
+    "civilianWord": "Trứng gà",
+    "undercoverWord": "Trứng vịt"
+  },
+  {
+    "id": "wp_000065",
+    "civilianWord": "Muối",
+    "undercoverWord": "Đường"
+  },
+  {
+    "id": "wp_000066",
+    "civilianWord": "Tiêu",
+    "undercoverWord": "Ớt"
+  },
+  {
+    "id": "wp_000067",
+    "civilianWord": "Tỏi",
+    "undercoverWord": "Hành"
+  },
+  {
+    "id": "wp_000068",
+    "civilianWord": "Gừng",
+    "undercoverWord": "Riềng"
+  },
+  {
+    "id": "wp_000069",
+    "civilianWord": "Nước mắm",
+    "undercoverWord": "Nước tương"
+  },
+  {
+    "id": "wp_000070",
+    "civilianWord": "Dầu ăn",
+    "undercoverWord": "Bơ"
+  },
+  {
+    "id": "wp_000071",
+    "civilianWord": "Bánh kem",
+    "undercoverWord": "Bánh flan"
+  },
+  {
+    "id": "wp_000072",
+    "civilianWord": "Bánh quy",
+    "undercoverWord": "Bánh wafer"
+  },
+  {
+    "id": "wp_000073",
+    "civilianWord": "Mật ong",
+    "undercoverWord": "Siro"
+  },
+  {
+    "id": "wp_000074",
+    "civilianWord": "Chanh",
+    "undercoverWord": "Tắc"
+  },
+  {
+    "id": "wp_000075",
+    "civilianWord": "Dừa",
+    "undercoverWord": "Mít"
+  },
+  {
+    "id": "wp_000076",
+    "civilianWord": "Nho",
+    "undercoverWord": "Cherry"
+  },
+  {
+    "id": "wp_000077",
+    "civilianWord": "Dâu tây",
+    "undercoverWord": "Việt quất"
+  },
+  {
+    "id": "wp_000078",
+    "civilianWord": "Khoai lang",
+    "undercoverWord": "Khoai tây"
+  },
+  {
+    "id": "wp_000079",
+    "civilianWord": "Cà rốt",
+    "undercoverWord": "Củ cải"
+  },
+  {
+    "id": "wp_000080",
+    "civilianWord": "Rau muống",
+    "undercoverWord": "Cải xanh"
+  },
+  {
+    "id": "wp_000081",
+    "civilianWord": "Áo khoác",
+    "undercoverWord": "Áo len"
+  },
+  {
+    "id": "wp_000082",
+    "civilianWord": "Váy",
+    "undercoverWord": "Quần"
+  },
+  {
+    "id": "wp_000083",
+    "civilianWord": "Dép",
+    "undercoverWord": "Giày"
+  },
+  {
+    "id": "wp_000084",
+    "civilianWord": "Khăn quàng",
+    "undercoverWord": "Mũ"
+  },
+  {
+    "id": "wp_000085",
+    "civilianWord": "Kính râm",
+    "undercoverWord": "Ô"
+  },
+  {
+    "id": "wp_000086",
+    "civilianWord": "Ví",
+    "undercoverWord": "Túi đeo chéo"
+  },
+  {
+    "id": "wp_000087",
+    "civilianWord": "Chìa khóa",
+    "undercoverWord": "Ổ khóa"
+  },
+  {
+    "id": "wp_000088",
+    "civilianWord": "Bàn chải",
+    "undercoverWord": "Kem đánh răng"
+  },
+  {
+    "id": "wp_000089",
+    "civilianWord": "Xà phòng",
+    "undercoverWord": "Dầu gội"
+  },
+  {
+    "id": "wp_000090",
+    "civilianWord": "Khăn tắm",
+    "undercoverWord": "Khăn giấy"
+  },
+  {
+    "id": "wp_000091",
+    "civilianWord": "Gương",
+    "undercoverWord": "Lược"
+  },
+  {
+    "id": "wp_000092",
+    "civilianWord": "Tủ lạnh",
+    "undercoverWord": "Lò vi sóng"
+  },
+  {
+    "id": "wp_000093",
+    "civilianWord": "Bếp gas",
+    "undercoverWord": "Nồi cơm điện"
+  },
+  {
+    "id": "wp_000094",
+    "civilianWord": "Quạt",
+    "undercoverWord": "Điều hòa"
+  },
+  {
+    "id": "wp_000095",
+    "civilianWord": "Máy giặt",
+    "undercoverWord": "Máy sấy"
+  },
+  {
+    "id": "wp_000096",
+    "civilianWord": "Ổ cắm",
+    "undercoverWord": "Công tắc"
+  },
+  {
+    "id": "wp_000097",
+    "civilianWord": "Đèn pin",
+    "undercoverWord": "Nến"
+  },
+  {
+    "id": "wp_000098",
+    "civilianWord": "Điều khiển",
+    "undercoverWord": "Pin"
+  },
+  {
+    "id": "wp_000099",
+    "civilianWord": "Thang",
+    "undercoverWord": "Lan can"
+  },
+  {
+    "id": "wp_000100",
+    "civilianWord": "Sân thượng",
+    "undercoverWord": "Tầng hầm"
   }
 ]

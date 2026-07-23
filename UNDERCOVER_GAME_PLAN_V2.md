@@ -502,10 +502,10 @@ Vẫn còn ít nhất 1 Dân
 ```text
 Vẫn còn ít nhất 1 Gián điệp
 và
-Số Gián điệp lớn hơn hoặc bằng số Dân còn sống
+Số Dân còn lại không quá 1 người
 ```
 
-Mũ Trắng không được cộng vào số Gián điệp khi kiểm tra điều kiện này. Nếu Gián điệp bị loại và vẫn còn Dân cùng Mũ Trắng, game tiếp tục.
+Mũ Trắng không được cộng vào số Gián điệp khi kiểm tra điều kiện này. Ví dụ `4 Dân + 4 Gián điệp` vẫn tiếp tục; game chỉ kết thúc khi còn tối đa 1 Dân và vẫn còn Gián điệp.
 
 ### Mũ Trắng thắng riêng
 
@@ -568,6 +568,7 @@ if (isMrWhiteGuessCorrect) {
 | ------------------------------- | ------------------ |
 | 3 Dân, 0 Undercover, 0 Mũ Trắng | Dân thắng          |
 | 2 Dân, 1 Undercover             | Tiếp tục           |
+| 4 Dân, 4 Undercover             | Tiếp tục           |
 | 2 Dân, 1 Mũ Trắng               | Tiếp tục           |
 | 1 Dân, 1 Undercover             | Phe xâm nhập thắng |
 | 1 Dân, 1 Mũ Trắng               | Tiếp tục           |
@@ -791,7 +792,7 @@ Yêu cầu bắt buộc:
 - Đoán đúng thì Mũ Trắng thắng.
 - Đoán sai thì tiếp tục game.
 - Dân thắng khi không còn Undercover và Mũ Trắng.
-- Gián điệp thắng khi còn ít nhất 1 Gián điệp và số Gián điệp bằng hoặc vượt số Dân.
+- Gián điệp thắng khi còn ít nhất 1 Gián điệp và số Dân còn lại không quá 1 người.
 - Mũ Trắng thắng khi đoán đúng từ hoặc là người sống sót cuối cùng.
 - Validate `word-pairs.vi.json` tự động trước build.
 - Nút tăng role không cho tổng role vượt tổng số người chơi.
