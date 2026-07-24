@@ -1,4 +1,4 @@
-import { Check, UserRound } from 'lucide-react'
+import { UserRound } from 'lucide-react'
 import { useState } from 'react'
 
 import { Button } from '@/components/ui/button'
@@ -25,16 +25,16 @@ export function VotingScreen({ onConfirmElimination, players }: VotingScreenProp
         </header>
 
         <Card className="mt-8 flex min-h-0 flex-1 flex-col border-white/20 bg-white/10 text-white backdrop-blur-md">
-          <CardHeader className="shrink-0">
-            <CardTitle className="text-white">Người chơi còn sống</CardTitle>
+          <CardHeader className="shrink-0 text-center">
+            <CardTitle className="text-center text-white">Người chơi còn sống</CardTitle>
           </CardHeader>
-          <CardContent className="min-h-0 flex-1 space-y-3 overflow-y-auto pb-28 [scrollbar-color:rgb(255_255_255_/_55%)_transparent] [scrollbar-width:thin] sm:grid sm:grid-cols-2 sm:space-y-0 sm:gap-3">
+          <CardContent className="grid min-h-0 flex-1 grid-cols-3 content-start gap-3 overflow-y-auto pb-28 [scrollbar-color:rgb(255_255_255_/_55%)_transparent] [scrollbar-width:thin]">
             {alivePlayers.map((player) => {
               const isSelected = player.id === selectedPlayerId
 
               return (
                 <Button
-                  className={`h-auto justify-start gap-3 rounded-xl border px-4 py-4 text-left ${isSelected ? 'border-orange-300 bg-orange-400/25 text-white' : 'border-white/15 bg-black/15 text-white hover:bg-white/15'}`}
+                  className={`h-28 min-w-0 flex-col justify-center gap-2 rounded-xl border px-2 py-3 text-center transition-colors active:translate-y-0 ${isSelected ? 'border-orange-300 bg-orange-400/25 text-white hover:bg-orange-400/25' : 'border-white/15 bg-black/15 text-white hover:bg-white/15'}`}
                   key={player.id}
                   onClick={() => setSelectedPlayerId(player.id)}
                   type="button"
@@ -43,8 +43,7 @@ export function VotingScreen({ onConfirmElimination, players }: VotingScreenProp
                   <span className="grid size-10 shrink-0 place-items-center rounded-full bg-white/15">
                     <UserRound className="size-5" />
                   </span>
-                  <span className="flex-1 font-bold">{player.name}</span>
-                  {isSelected && <Check className="size-5 text-orange-300" />}
+                  <span className="w-full min-w-0 break-words text-center text-sm font-bold leading-tight">{player.name}</span>
                 </Button>
               )
             })}
@@ -52,7 +51,7 @@ export function VotingScreen({ onConfirmElimination, players }: VotingScreenProp
         </Card>
 
         {selectedPlayer && (
-          <div className="fixed inset-x-4 bottom-4 z-20 mx-auto max-w-[760px] rounded-2xl border border-orange-200/45 bg-slate-950/90 p-4 text-center shadow-[0_16px_40px_rgb(0_0_0_/_35%)] backdrop-blur-xl">
+          <div className="fixed bottom-4 left-1/2 z-20 w-[calc(100%-2rem)] max-w-[760px] -translate-x-1/2 rounded-2xl border border-orange-200/45 bg-slate-950/90 p-4 text-center shadow-[0_16px_40px_rgb(0_0_0_/_35%)] backdrop-blur-xl">
             <p className="m-0 text-white/75">Loại người chơi này?</p>
             <p className="m-0 mt-1 text-xl font-extrabold text-white">{selectedPlayer.name}</p>
             <div className="mt-4 flex justify-center gap-3">

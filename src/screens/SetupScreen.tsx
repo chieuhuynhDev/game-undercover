@@ -30,8 +30,8 @@ export function SetupScreen() {
   const mrWhiteMax = setupPlayers.length - roleCounts.civilian - roleCounts.undercover
 
   return (
-    <main className="relative isolate h-svh min-h-svh overflow-hidden text-white">
-      <div className="mx-auto flex h-full w-[calc(100%-32px)] max-w-[920px] flex-col overflow-hidden pb-12 pt-7 max-[700px]:w-[calc(100%-24px)] max-[700px]:overflow-y-auto max-[700px]:pb-6 max-[700px]:pt-[18px]">
+    <main className="relative isolate h-svh min-h-svh overflow-hidden text-white max-[700px]:h-auto max-[700px]:overflow-y-auto">
+      <div className="mx-auto flex h-full w-[calc(100%-32px)] max-w-[920px] flex-col overflow-hidden pb-12 pt-7 max-[700px]:h-auto max-[700px]:min-h-svh max-[700px]:w-[calc(100%-24px)] max-[700px]:overflow-visible max-[700px]:pb-6 max-[700px]:pt-[18px]">
         <header className="flex shrink-0 items-center gap-3">
           <div aria-hidden="true" className="grid size-11 place-items-center rounded-[14px] border border-white/42 bg-[#0ea5e9]/76 text-2xl font-extrabold shadow-[0_8px_18px_rgb(0_0_0_/_18%)]">U</div>
           <div>
@@ -48,14 +48,14 @@ export function SetupScreen() {
         </section>
 
         <div className="grid min-h-0 grid-cols-[minmax(0,1.15fr)_minmax(300px,0.85fr)] items-stretch gap-5 max-[700px]:grid-cols-1">
-          <Card className="flex min-h-0 flex-col border-white/42 bg-[rgb(24_45_55_/_35%)] text-white shadow-[0_14px_34px_rgb(0_0_0_/_18%)] backdrop-blur-[10px]">
+          <Card className="flex min-h-0 flex-col border-white/42 bg-[rgb(24_45_55_/_35%)] text-white shadow-[0_14px_34px_rgb(0_0_0_/_18%)] backdrop-blur-[10px] max-[700px]:h-[390px]">
             <CardHeader><CardTitle className="text-white">Người chơi</CardTitle><p className="m-0 text-sm text-white/78">Mỗi người chơi một dòng</p></CardHeader>
             <CardContent className="flex min-h-0 flex-1 flex-col gap-3">
               <div className="min-h-0 flex-1 space-y-3 overflow-y-auto pr-1 [scrollbar-color:rgb(255_255_255_/_55%)_transparent] [scrollbar-width:thin]">
                 {setupPlayers.map((player, index) => (
                   <div className="grid grid-cols-[28px_minmax(0,1fr)_32px] items-center gap-2" key={player.id}>
                     <Label className="text-center text-sm font-bold text-white/76" htmlFor={player.id}>{index + 1}</Label>
-                    <Input aria-label={`Tên người chơi ${index + 1}`} autoComplete="off" className="border-white/50 bg-white/14 text-white placeholder:text-white/65 focus-visible:border-white/90 focus-visible:ring-white/20" id={player.id} onChange={(event) => updateSetupPlayer(player.id, event.target.value)} placeholder={`Tên người chơi ${index + 1}`} value={player.name} />
+                    <Input aria-label={`Tên người chơi ${index + 1}`} autoComplete="off" className="border-white/50 bg-white/14 text-[16px] text-white placeholder:text-white/65 focus-visible:border-white/90 focus-visible:ring-white/20" id={player.id} onChange={(event) => updateSetupPlayer(player.id, event.target.value)} placeholder={`Tên người chơi ${index + 1}`} value={player.name} />
                     {setupPlayers.length > 3 && <Button aria-label={`Xóa người chơi ${index + 1}`} className="text-white/75 hover:bg-white/16" onClick={() => removeSetupPlayer(player.id)} size="icon" type="button" variant="ghost"><Trash2 /></Button>}
                   </div>
                 ))}
