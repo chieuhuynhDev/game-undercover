@@ -63,6 +63,7 @@ html {
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
+  -webkit-text-size-adjust: 100%;
 }
 
 body {
@@ -70,9 +71,25 @@ body {
   min-height: 100svh;
   margin: 0;
   background: var(--background);
+  overflow-x: hidden;
 }
 
 button,
 input {
   font: inherit;
+}
+
+input,
+select,
+textarea {
+  font-size: 16px !important;
+}
+
+/* iOS Chrome/Safari may zoom focused controls when their computed size is below 16px. */
+@media (pointer: coarse) {
+  input,
+  select,
+  textarea {
+    font-size: 16px !important;
+  }
 }
